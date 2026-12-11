@@ -23,6 +23,10 @@ jobs:
         run: |
           echo "EXAM_API_KEY=${{ secrets.EXAM_API_KEY }}" > .env
 
+      - name: Buat Debug Keystore Otomatis
+        run: |
+          keytool -genkey -v -keystore debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
+
       - name: Beri izin eksekusi Gradle
         run: chmod +x gradlew
 
