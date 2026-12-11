@@ -1,0 +1,6 @@
+{
+  "name": "ExamBrowser MasBaim",
+  "description": "Aplikasi peramban ujian layar penuh dengan perlindungan anti-screenshot, kunci tombol kembali, dan verifikasi kata sandi keluar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

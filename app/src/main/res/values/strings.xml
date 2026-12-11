@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">ExamBrowser MasBaim</string>
+    <string name="home_subtitle">Peramban Ujian Terproteksi</string>
+    <string name="home_banner_cd">Ilustrasi perisai keamanan peramban ujian</string>
+    <string name="home_url_card_title">Akses Portal Ujian</string>
+    <string name="home_url_card_hint">Masukkan alamat URL ujian yang diberikan pengawas untuk memulai sesi layar penuh terkunci.</string>
+    <string name="home_url_label">URL Ujian</string>
+    <string name="home_url_placeholder">https://ujian.sekolah.sch.id</string>
+    <string name="home_clear_url_cd">Hapus URL</string>
+    <string name="home_start_exam_button">Mulai Ujian</string>
+    <string name="home_security_section_title">Proteksi Aktif Saat Ujian</string>
+    <string name="security_fullscreen_title">Immersive Mode</string>
+    <string name="security_fullscreen_desc">Menyembunyikan status bar &amp; navigasi</string>
+    <string name="security_flag_secure_title">Alarm Anti-Curang</string>
+    <string name="security_flag_secure_desc">Deteksi keluar &amp; alarm suara keras</string>
+    <string name="security_back_lock_title">Kunci Tombol Back</string>
+    <string name="security_back_lock_desc">Mencegah keluar tidak sengaja</string>
+    <string name="security_exit_pin_title">Sandi Server Dinamis</string>
+    <string name="security_exit_pin_desc">Sandi keluar otomatis dari server</string>
+
+    <string name="config_sync_loading">Sinkronisasi…</string>
+    <string name="config_sync_synced">Server Terhubung</string>
+    <string name="config_sync_fallback">Mode Cadangan</string>
+
+    <string name="error_url_empty">Masukkan URL ujian terlebih dahulu.</string>
+    <string name="error_url_invalid">Format URL tidak valid. Gunakan alamat web seperti https://contoh.com</string>
+    <string name="error_url_scheme">Hanya protokol http:// atau https:// yang diizinkan.</string>
+
+    <string name="exam_exit_button">Keluar</string>
+    <string name="exam_exit_button_cd">Keluar dari ujian</string>
+    <string name="exam_back_blocked_notice">Tombol kembali dinonaktifkan selama ujian berlangsung.</string>
+    <string name="exam_exit_dialog_title">Keluar dari Ujian?</string>
+    <string name="exam_exit_dialog_message">Masukkan kata sandi pengawas untuk mengakhiri sesi ujian dan kembali ke Beranda.</string>
+    <string name="exam_exit_password_label">Kata Sandi</string>
+    <string name="exam_exit_password_placeholder">Masukkan kata sandi</string>
+    <string name="exam_exit_password_error">Kata sandi salah. Silakan coba lagi.</string>
+    <string name="exam_exit_cancel">Batal</string>
+    <string name="exam_exit_confirm">Keluar Ujian</string>
+    <string name="exam_show_password_cd">Tampilkan atau sembunyikan kata sandi</string>
+
+    <string name="exam_loading_label">Memuat halaman ujian…</string>
+    <string name="exam_error_title">Gagal Memuat Halaman</string>
+    <string name="exam_error_subtitle">Periksa koneksi internet Anda atau pastikan URL ujian sudah benar.</string>
+    <string name="exam_retry_button">Muat Ulang</string>
+
+    <string name="exam_cheat_warning_title">PERINGATAN: TERDETEKSI KELUAR DARI UJIAN!</string>
+    <string name="exam_cheat_warning_subtitle">Aplikasi mendeteksi perpindahan layar atau percobaan keluar tanpa kata sandi pengawas. Pelanggaran ke-%1$d tercatat. Masukkan sandi pengawas untuk mematikan alarm.</string>
+    <string name="exam_cheat_silence_button">Matikan Alarm &amp; Lanjutkan</string>
+    <string name="exam_cheat_exit_button">Keluar Ujian</string>
+</resources>
