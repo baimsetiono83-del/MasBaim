@@ -1,0 +1,38 @@
+name: Build ExamBrowser APK
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+
+      - name: Siapkan Environment Key
+        run: |
+          echo "EXAM_API_KEY=${{ secrets.EXAM_API_KEY }}" > .env
+
+      - name: Beri izin eksekusi Gradle
+        run: chmod +x gradlew
+
+      - name: Build Universal APK
+        env:
+          EXAM_API_KEY: ${{ secrets.EXAM_API_KEY }}
+        run: ./gradlew assembleDebug
+
+      - name: Upload File APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: ExamBrowser-MasBaim-APK
+          path: app/build/outputs/apk/debug/*.apk
